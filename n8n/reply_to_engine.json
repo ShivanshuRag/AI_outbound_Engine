@@ -1,0 +1,78 @@
+{
+  "name": "AI Outbound Engine - Gmail Reply Intake",
+  "nodes": [
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "simple": true,
+        "filters": {
+          "readStatus": "unread"
+        },
+        "options": {}
+      },
+      "id": "e9e2d8b3-8d1b-4f58-b87c-1a5a0f1f3f01",
+      "name": "Gmail Trigger - Incoming Replies",
+      "type": "n8n-nodes-base.gmailTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300],
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YOUR_GMAIL_CREDENTIAL_ID",
+          "name": "Connect your Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/webhook/reply",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "x-webhook-secret",
+              "value": "={{$env.OUTBOUND_WEBHOOK_SECRET}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { email: $json.from, subject: $json.subject || '', body: $json.textPlain || $json.text || $json.snippet || '', message_id: $json.id || '' } }}",
+        "options": {}
+      },
+      "id": "c8cfe2ce-a9d1-42e5-a47f-83a6c6c68002",
+      "name": "POST Reply to Outbound Engine",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Gmail Trigger - Incoming Replies": {
+      "main": [
+        [
+          {
+            "node": "POST Reply to Outbound Engine",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "b1fd45b7-6bb1-4434-8c9a-3f19a6d10003",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

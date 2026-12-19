@@ -1,0 +1,11 @@
+company_name,domain,website_url,industry,employee_count,country,funding_stage,hiring_signal,hiring_roles,signal_source_url,signal_detected_at,research_notes
+Northstar Metrics,northstarmetrics.example,https://northstarmetrics.example,SaaS,120,United States,Series A,1,Revenue Operations Manager; SDR Manager,https://jobs.northstarmetrics.example,2026-12-01,DEMO DATA ONLY. Replace with verified public-source evidence.
+Brightpath Cloud,brightpathcloud.example,https://brightpathcloud.example,Software,80,United States,Seed,1,Account Executive; Sales Operations,https://jobs.brightpathcloud.example,2026-12-02,DEMO DATA ONLY. Replace with verified public-source evidence.
+OrbitLedger,orbitledger.example,https://orbitledger.example,FinTech SaaS,240,United Kingdom,Series B,0,,, ,DEMO DATA ONLY.
+Fieldwise AI,fieldwiseai.example,https://fieldwiseai.example,Artificial Intelligence Software,55,United States,Seed,1,Growth Lead; Demand Generation,https://jobs.fieldwiseai.example,2026-12-04,DEMO DATA ONLY. Replace with verified public-source evidence.
+CedarStack,cedarstack.example,https://cedarstack.example,Developer Tools SaaS,410,United States,Series C,0,,, ,DEMO DATA ONLY.
+HarborOps,harborops.example,https://harborops.example,Logistics Software,35,Canada,Bootstrapped,1,Sales Development Representative,https://jobs.harborops.example,2026-12-03,DEMO DATA ONLY. Replace with verified public-source evidence.
+NovaHR Systems,novahrsystems.example,https://novahrsystems.example,HR Tech SaaS,700,United States,Series B,0,,, ,DEMO DATA ONLY.
+PeakSignal,peaksignal.example,https://peaksignal.example,Marketing Technology,95,Australia,Series A,1,Head of Sales; Marketing Operations,https://jobs.peaksignal.example,2026-12-05,DEMO DATA ONLY. Replace with verified public-source evidence.
+MapleWorks, mapleworks.example,https://mapleworks.example,Enterprise Software,180,Canada,Series A,0,,, ,DEMO DATA ONLY.
+CloudLoom,cloudloom.example,https://cloudloom.example,Information Technology,28,United States,Unknown,1,Founding Account Executive,https://jobs.cloudloom.example,2026-12-06,DEMO DATA ONLY. Replace with verified public-source evidence.
